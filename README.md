@@ -4,10 +4,13 @@ A clean and simple **Text-to-Speech (TTS) web application** built using HTML, CS
 
 ---
 
-## 🚀 Live Demo
-👉 Add your deployed link here  
-`https://your-live-link.com`
+## 🚀 Live Demo  
+👉 https://text-to-voice-converter-tau.vercel.app/
+---
+## 📸 Screenshots  
 
+### 💬 Interface  
+![UI](./1.png)
 ---
 
 ## 📌 Features
@@ -63,4 +66,4 @@ A clean and simple **Text-to-Speech (TTS) web application** built using HTML, CS
 1. Clone the repository  
 
 ```bash
-git clone https://github.com/your-username/text-to-speech.git
+git clone https://github.com/bs-bhaskar/text-to-voice-converter.git

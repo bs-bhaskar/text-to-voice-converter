@@ -61,10 +61,10 @@ document.querySelector("button").addEventListener("click",()=>{//when user click
     window.speechSynthesis.speak(speech);//browser starts speak
 });
 
-// 🔥 Full Flow (real understanding)
+// Full Flow
 // Page load
-// Voices load hoti hain
-// Dropdown fill hota hai
-// User text likhta hai
-// Voice choose karta hai
-// Button click → system bolta hai 🎤
+// Voices load
+// Dropdown fill
+// User write text
+// choose voices
+// Button click → system speak 🎤
